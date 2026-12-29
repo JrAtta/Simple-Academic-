@@ -1,0 +1,16 @@
+C:\Users\El-Sakka group\source\CSharpFundamentals\ConsoleApp3\ConsoleApp3\bin\Debug\net10.0\simple academic ‎.exe
+C:\Users\El-Sakka group\source\CSharpFundamentals\ConsoleApp3\ConsoleApp3\bin\Debug\net10.0\simple academic ‎.deps.json
+C:\Users\El-Sakka group\source\CSharpFundamentals\ConsoleApp3\ConsoleApp3\bin\Debug\net10.0\simple academic ‎.runtimeconfig.json
+C:\Users\El-Sakka group\source\CSharpFundamentals\ConsoleApp3\ConsoleApp3\bin\Debug\net10.0\simple academic ‎.runtimeconfig.dev.json
+C:\Users\El-Sakka group\source\CSharpFundamentals\ConsoleApp3\ConsoleApp3\bin\Debug\net10.0\simple academic ‎.dll
+C:\Users\El-Sakka group\source\CSharpFundamentals\ConsoleApp3\ConsoleApp3\bin\Debug\net10.0\simple academic ‎.pdb
+C:\Users\El-Sakka group\source\CSharpFundamentals\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\simple academic ‎.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\El-Sakka group\source\CSharpFundamentals\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\simple academic ‎.AssemblyInfoInputs.cache
+C:\Users\El-Sakka group\source\CSharpFundamentals\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\simple academic ‎.AssemblyInfo.cs
+C:\Users\El-Sakka group\source\CSharpFundamentals\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\simple academic ‎.csproj.CoreCompileInputs.cache
+C:\Users\El-Sakka group\source\CSharpFundamentals\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\simple academic ‎.dll
+C:\Users\El-Sakka group\source\CSharpFundamentals\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\refint\simple academic ‎.dll
+C:\Users\El-Sakka group\source\CSharpFundamentals\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\simple academic ‎.pdb
+C:\Users\El-Sakka group\source\CSharpFundamentals\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\simple academic ‎.genruntimeconfig.cache
+C:\Users\El-Sakka group\source\CSharpFundamentals\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\ref\simple academic ‎.dll
+C:\Users\El-Sakka group\source\CSharpFundamentals\ConsoleApp3\ConsoleApp3\obj\Debug\net10.0\simple a.BCDE1639.Up2Date

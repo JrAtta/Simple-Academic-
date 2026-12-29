@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\El-Sakka group\\source\\CSharpFundamentals\\ConsoleApp3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D5C40211-94C9-4809-BD70-97903542C98A}|ConsoleApp3\\ConsoleApp3.csproj|c:\\users\\el-sakka group\\source\\csharpfundamentals\\consoleapp3\\consoleapp3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5C40211-94C9-4809-BD70-97903542C98A}|ConsoleApp3\\ConsoleApp3.csproj|solutionrelative:consoleapp3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5C40211-94C9-4809-BD70-97903542C98A}|ConsoleApp3\\simple academic \u200E.csproj|c:\\users\\el-sakka group\\source\\csharpfundamentals\\consoleapp3\\consoleapp3\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5C40211-94C9-4809-BD70-97903542C98A}|ConsoleApp3\\simple academic \u200E.csproj|solutionrelative:consoleapp3\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5C40211-94C9-4809-BD70-97903542C98A}|ConsoleApp3\\simple academic \u200E.csproj|c:\\users\\el-sakka group\\source\\csharpfundamentals\\consoleapp3\\consoleapp3\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5C40211-94C9-4809-BD70-97903542C98A}|ConsoleApp3\\simple academic \u200E.csproj|solutionrelative:consoleapp3\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5C40211-94C9-4809-BD70-97903542C98A}|ConsoleApp3\\simple academic \u200E.csproj|c:\\users\\el-sakka group\\source\\csharpfundamentals\\consoleapp3\\consoleapp3\\projectteam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5C40211-94C9-4809-BD70-97903542C98A}|ConsoleApp3\\simple academic \u200E.csproj|solutionrelative:consoleapp3\\projectteam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5C40211-94C9-4809-BD70-97903542C98A}|ConsoleApp3\\simple academic \u200E.csproj|c:\\users\\el-sakka group\\source\\csharpfundamentals\\consoleapp3\\consoleapp3\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D5C40211-94C9-4809-BD70-97903542C98A}|ConsoleApp3\\simple academic \u200E.csproj|solutionrelative:consoleapp3\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProjectTeam.cs",
+              "DocumentMoniker": "C:\\Users\\El-Sakka group\\source\\CSharpFundamentals\\ConsoleApp3\\ConsoleApp3\\ProjectTeam.cs",
+              "RelativeDocumentMoniker": "ConsoleApp3\\ProjectTeam.cs",
+              "ToolTip": "C:\\Users\\El-Sakka group\\source\\CSharpFundamentals\\ConsoleApp3\\ConsoleApp3\\ProjectTeam.cs",
+              "RelativeToolTip": "ConsoleApp3\\ProjectTeam.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T12:01:51.803Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\El-Sakka group\\source\\CSharpFundamentals\\ConsoleApp3\\ConsoleApp3\\Teacher.cs",
+              "RelativeDocumentMoniker": "ConsoleApp3\\Teacher.cs",
+              "ToolTip": "C:\\Users\\El-Sakka group\\source\\CSharpFundamentals\\ConsoleApp3\\ConsoleApp3\\Teacher.cs",
+              "RelativeToolTip": "ConsoleApp3\\Teacher.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T16:49:21.809Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\El-Sakka group\\source\\CSharpFundamentals\\ConsoleApp3\\ConsoleApp3\\Student.cs",
+              "RelativeDocumentMoniker": "ConsoleApp3\\Student.cs",
+              "ToolTip": "C:\\Users\\El-Sakka group\\source\\CSharpFundamentals\\ConsoleApp3\\ConsoleApp3\\Student.cs",
+              "RelativeToolTip": "ConsoleApp3\\Student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T16:45:35.16Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\El-Sakka group\\source\\CSharpFundamentals\\ConsoleApp3\\ConsoleApp3\\Person.cs",
+              "RelativeDocumentMoniker": "ConsoleApp3\\Person.cs",
+              "ToolTip": "C:\\Users\\El-Sakka group\\source\\CSharpFundamentals\\ConsoleApp3\\ConsoleApp3\\Person.cs",
+              "RelativeToolTip": "ConsoleApp3\\Person.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T16:44:51.727Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\El-Sakka group\\source\\CSharpFundamentals\\ConsoleApp3\\ConsoleApp3\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp3\\Program.cs",
+              "ToolTip": "C:\\Users\\El-Sakka group\\source\\CSharpFundamentals\\ConsoleApp3\\ConsoleApp3\\Program.cs",
+              "RelativeToolTip": "ConsoleApp3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T16:43:44.772Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
